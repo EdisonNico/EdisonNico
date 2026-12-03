@@ -7,7 +7,7 @@
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=edisonnicotucno@gmail.com">
     <img src="https://img.shields.io/badge/CORREO-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo">
   </a>
-  <a href="https://utpedupe-my.sharepoint.com/:b:/g/personal/u23263828_utp_edu_pe/IQC1V4Ut9qvOSJniX0hkPdi5Aegq8oyF_rSgcmmb3AXmmeo?e=uGBXBv">
+  <a href="https://utpedupe-my.sharepoint.com/:b:/g/personal/u23263828_utp_edu_pe/IQBpT8IjfJx9QLRH1SN4EpuIAWlZKzzyK3A8RKbFCkLSEdE?e=DlZOQ5">
     <img src="https://img.shields.io/badge/CV-4B5563?style=for-the-badge" alt="CV">
   </a>
 </div>
