@@ -115,4 +115,8 @@ Estudiante de Ingeniería de Sistemas e Informática y desarrollador Full Stack.
   <br><br>
   <img height="170" src="profile-summary-card-output/github_dark/3-stats.svg" alt="Estadísticas" />
   <img height="170" src="profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Lenguajes" />
+  <br><br>
+  <img width="100%" src="profile-summary-card-output/github_dark/0-profile-details.svg" alt="Resumen de contribuciones" />
+  <br><br>
+  <img src="https://streak-stats.demolab.com?user=EdisonNico&theme=github-dark-blue&locale=es" alt="Racha y contribuciones totales" />
 </div>
