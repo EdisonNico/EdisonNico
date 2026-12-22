@@ -1,6 +1,10 @@
 <div align="center">
   <img src="assets/terminal.svg" alt="whoami" width="100%">
   <br><br>
+  <!-- Botones de contacto y enlaces principales -->
+  <a href="https://portafolio-ojta.onrender.com">
+    <img src="https://img.shields.io/badge/PORTAFOLIO-39FF88?style=for-the-badge&logo=render&logoColor=black" alt="Portafolio">
+  </a>
   <a href="https://www.linkedin.com/in/edison-nico-durand-tucno-b556921a2">
     <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
@@ -11,11 +15,14 @@
     <img src="https://img.shields.io/badge/CV-4B5563?style=for-the-badge" alt="CV">
   </a>
 </div>
+
 ---
 
 ## $ whoami
 
 Estudiante de Ingeniería de Sistemas e Informática y desarrollador Full Stack. Me apasionan el desarrollo web, los videojuegos 2D, la gestión de bases de datos y la arquitectura de redes.
+
+Mira mi portafolio completo en [portafolio-ojta.onrender.com](https://portafolio-ojta.onrender.com).
 
 - Desarrollo aplicaciones web full stack en equipo (frontend, backend y base de datos).
 - Creo videojuegos 2D en el navegador con Phaser.
@@ -78,19 +85,18 @@ Estudiante de Ingeniería de Sistemas e Informática y desarrollador Full Stack.
       <code>Phaser 3</code> <code>JavaScript</code> <code>Canvas API</code> <code>Web Audio API</code> <code>Render</code>
     </td>
     <td width="50%" valign="top">
-  <h3><a href="https://rustica-ihm.onrender.com">Rústica Perú</a></h3>
-  <p>Sitio web accesible de Rústica Perú para personas con dificultades visuales, motoras y cognitivas: reservas reales con correo, versión móvil para usar con una mano, lector de voz, modo noche, paletas para daltonismo y panel de administración. Caso de estudio del curso Interacción Hombre-Máquina.</p>
-  <p><a href="https://rustica-ihm.onrender.com">Demo en vivo</a> · <a href="https://github.com/EdisonNico/Rustica_HMI">Código del sitio</a> </p>
-  <code>Next.js</code> <code>TypeScript</code> <code>Tailwind</code> <code>Spring Boot</code> <code>Supabase</code>
-</td>
+      <h3><a href="https://rustica-ihm.onrender.com">Rústica Perú</a></h3>
+      <p>Sitio web accesible de Rústica Perú para personas con dificultades visuales, motoras y cognitivas: reservas reales con correo, versión móvil para usar con una mano, lector de voz, modo noche, paletas para daltonismo y panel de administración. Caso de estudio del curso Interacción Hombre-Máquina.</p>
+      <p><a href="https://rustica-ihm.onrender.com">Demo en vivo</a> · <a href="https://github.com/EdisonNico/Rustica_HMI">Código del sitio</a></p>
+      <code>Next.js</code> <code>TypeScript</code> <code>Tailwind</code> <code>Spring Boot</code> <code>Supabase</code>
+    </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Nexora</h3>
-      <p>Proyecto en desarrollo. Próximamente.</p>
-      <!-- TODO: completar descripción, links (demo y código) y herramientas cuando termine el proyecto -->
-      <p><em>Demo en vivo · Código Privado</em></p>
-      <code>Por definir</code>
+      <h3><a href="https://nexora-frontend-fv2g.onrender.com">Nexora</a></h3>
+      <p>Plataforma para ingenieros y personas del mundo tecnológico: comunidades gratuitas, preguntas y respuestas, y recursos de sistemas, redes, telecomunicaciones y ciberseguridad. Permitirá explorar y comprar hardware con un protocolo de seguridad, e incluye monitoreo para controlar contenido indebido. En desarrollo.</p>
+      <p><a href="https://nexora-frontend-fv2g.onrender.com">Demo en vivo</a> · Código privado</p>
+      <code>Next.js</code> <code>TypeScript</code> <code>Spring Boot</code> <code>Render</code>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://cucugoyo-store.onrender.com">Cucugoyo Store</a></h3>
@@ -115,4 +121,4 @@ Estudiante de Ingeniería de Sistemas e Informática y desarrollador Full Stack.
   <br><br>
   <img height="170" src="profile-summary-card-output/github_dark/3-stats.svg" alt="Estadísticas" />
   <img height="170" src="profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Lenguajes" />
-</div>****
+</div>
